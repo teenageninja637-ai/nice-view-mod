@@ -4,7 +4,7 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: chance                         #new entry
+    - name: teenageninja637-ai                         #new entry
       url-base: https://github.com/teenageninja637-ai  #new entry
   projects:
     - name: zmk
@@ -12,7 +12,7 @@ manifest:
       revision: v0.3                      #new entry
       import: app/west.yml
     - name: nice-view-mod                 #new entry
-      remote: chance                       #new entry
-      revision: v0.3                      #new entry
+      remote: teenageninja637-ai          #new entry
+      revision: main                      #new entry
   self:
     path: config
